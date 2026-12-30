@@ -23,6 +23,7 @@ We share software tools developed in the lab, code and data associated with our 
 | [MOBCAL](https://github.com/bushgroup/MOBCAL) | Collision cross sections by the trajectory method: foundational Fortran physics with a Python driver, process fanout, installer, and GUI. This is a maintained successor to [MOBCAL-2000](https://github.com/bushgroup/mobcal-2000), [MOBCAL-2012](https://github.com/bushgroup/mobcal-2012), and [MOBCAL-2018](https://github.com/bushgroup/mobcal-2018). |
 | [mainspring](https://github.com/bushgroup/mainspring) | Interactive viewer and Python reader for UIMF ion mobility mass spectrometry files. Also enables live streaming of UIMF files during data acquisition. |
 | [clockwork](https://github.com/bushgroup/clockwork) | Control software for ion mobility mass spectrometers. Coordinates Modular Intelligent Power Supplies and a SA-220P digitizer to enable complex experiments. |
+| [pyrometer](https://github.com/bushgroup/pyrometer) | pyrometer estimates the internal temperature of ions activated by collisions in ion mobility and mass spectrometry, starting from SIMION trajectories. |
 | [translational-temperature](https://github.com/bushgroup/translational-temperature) | Estimates the effective translational temperature of ions from ion trajectory simulations. This is a companion to [doi:10.1021/jasms.6c00218](https://doi.org/10.1021/jasms.6c00218) |
 
 ### Publication Code & Data
